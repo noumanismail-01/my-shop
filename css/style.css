@@ -1,0 +1,194 @@
+
+tr,td{
+    text-align: center;
+    vertical-align: middle;
+    white-space: nowrap;
+}
+tr td img{
+    aspect-ratio: 1;
+    object-fit: contain;
+    width: 60px;
+}
+.loading-effect{
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    height: 90vh;
+    width: 100vw;
+    z-index: 1;
+    backdrop-filter: blur(50px);   
+    display: none;
+}
+.loading-effect p{
+    animation: loadingEffect 1s infinite ease-in-out alternate;
+}
+#password-btn{
+    cursor: pointer;
+}
+main{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    width: 100vw;
+}
+.hero{
+    margin: auto;
+    height: calc(100vh - 70px);
+    border: none;
+}
+.category{
+    min-height: 100vh;
+}
+.category .card{
+    cursor: pointer;
+    width: 19rem;
+    height: 450px;
+    margin: 2px;
+    border: none;
+}
+.category .card img {
+    height: 72%;
+    object-fit: cover;
+}
+.mini-about-us{
+    min-height: 100vh;
+}
+.grid-images{
+    height: 80vh;
+    display: grid;
+    gap: 5px;
+    border-radius: 5px;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: repeat(3,1fr);
+}
+.grid-images img{
+    aspect-ratio: 1;
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+}
+.grid-images img:nth-child(1){
+    grid-row: 1/4;
+}
+.grid-images img:nth-child(2){
+    grid-row: 1/2;
+}
+.grid-images img:nth-child(3){
+    grid-row: 2/4;
+}
+.grid-images img:nth-child(4){
+    grid-row: 1/3;
+}
+.grid-images img:nth-child(5){
+    grid-row: 3/4;
+}
+
+.best-sales{
+    min-height: 100vh;
+}
+.best-sales .row{
+    margin: auto;
+    width: 100%;
+}
+.best-sales .card{
+    margin: 2px;
+    width: 19rem;
+    height: 450px;
+    border: none;
+}
+.best-sales .card img{
+    aspect-ratio: 1;
+    object-fit: cover;
+
+}
+/* signup page and login css */
+.signup,.login{
+    height: calc(100vh - 100px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.signup img , .login img{
+    height: 70vh;
+}
+ 
+/* signup page and login css end */
+
+/* About page  */
+.background-image{
+    height: 20vh;
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-repeat: no-repeat;
+    background-image: url("../images/banner.jpg");
+    background-size: cover;
+    background-position: center;
+    background-blend-mode: difference;
+    text-shadow: 1px 1px black;
+}
+/* About page end */
+
+
+@keyframes loadingEffect {
+    from{
+        opacity: 0.5;
+        backdrop-filter: blur(50px);   
+    }
+    to{
+        opacity: 1;
+        backdrop-filter: blur(50px);  
+    }
+}
+
+
+
+/* admin */
+.admin-profile{
+    overflow: hidden;
+    height: 45px;
+    width: 45px;
+    border-radius: 50%;
+    border: none;
+}
+.admin-profile img{
+    height: 100%;
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+}
+.admin-sidebar{
+    width: 30vh;
+    position: fixed;
+    background-color: rgb(85 85 85);
+    height: calc(100vh - 65px);
+}
+.menu-heading{
+    margin: 5px 0px;
+    border: 2px solid;    
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.menu-items{
+    display: block;
+}
+.menu-items li{
+    font-size: 1rem;
+}
+.menu-items li:hover{
+    background-color: #22222281;
+}
+.toggle-btn{
+    cursor: pointer;
+}
+.main-content{
+    width: calc(100vw - 30vh);
+    position: relative;
+    left: 30vh;
+}
